@@ -23,11 +23,11 @@
     },
     "nixpkgs-darwin": {
       "locked": {
-        "lastModified": 1796009314,
-        "narHash": "sha256-Oeb2EtuEHDf5aGVGXsDk1m4kEtBBuL+MKAGZDD9Ie+c=",
-        "rev": "54a944dd593ecbb99207abbad072442e0c7fed09",
+        "lastModified": 1796171705,
+        "narHash": "sha256-irFttyjkoj1hhpJIwreyfD4evKJ53vnsPvyFPB1DW0E=",
+        "rev": "38ecf12a383071a988ae94e929e06447d74a34e4",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/26.05-darwin/nixpkgs-darwin-26.05pre1019749.54a944dd593e/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/26.05-darwin/nixpkgs-darwin-26.05pre1019856.38ecf12a3830/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -36,11 +36,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1796020869,
-        "narHash": "sha256-cz+smfRvoExHTYYbJfw+1pm6BcXZlK5redY2ukHI77g=",
-        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
+        "lastModified": 1796090349,
+        "narHash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI=",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133038.7687e73ff439/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
