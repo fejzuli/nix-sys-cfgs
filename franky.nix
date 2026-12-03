@@ -51,6 +51,7 @@
     starship
     stylua
     tree-sitter
+    unstable.kitty
     unstable.neovim
     wezterm
   ];
