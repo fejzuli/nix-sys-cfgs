@@ -43,6 +43,7 @@
     fd
     git
     librewolf
+    lua-language-server
     nh
     nixfmt
     openssh
